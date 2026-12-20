@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "ليزر تاغ AR",
+  "short_name": "ليزر تاغ",
+  "description": "لعبة ليزر تاغ بالواقع المعزز بالوضع العمودي، مع غرف محلية عبر Wi‑Fi.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#120704",
+  "theme_color": "#120704",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {"src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
